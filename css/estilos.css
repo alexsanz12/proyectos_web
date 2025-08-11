@@ -1,0 +1,295 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #122b6d;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 5rem;
+    height: 30px;
+}
+
+#titulo_cabecera {
+    flex-grow: 1;
+    text-align: center;
+    font-size: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Estilos base del menú */
+#menu {
+  position: fixed;      /* posición fija */
+  top: 70px;            /* debajo de la cabecera */
+  left: 0;              /* alineado a la izquierda */
+  height: 90%;          /* altura del 90% de la ventana */
+  background-color: #122b6d;
+  color: white;
+  width: 90px;          /* ancho cuando está colapsado */
+  overflow-x: hidden;   /* sin scroll horizontal */
+  transition: width 0.6s ease; /* transición suave */
+  border-radius: 0 50px 50px 0; /* bordes redondeados a la derecha */
+  z-index: 1000; /* asegurarnos de que esté por encima de otros elementos */
+}
+
+/* Cuando está expandido */
+#menu.expandir {
+  width: 300px; /* ancho cuando está abierto */
+}
+
+/* Lista */
+#menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Items */
+#menu ul li {
+  margin: 15px 0;
+}
+
+/* Links */
+#menu ul li a,
+#menu ul li button {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    white-space: nowrap; /* evitar salto de línea */
+    border: none;
+    border-radius: 50%;
+    background: none;
+}
+
+/* Iconos */
+#menu .icono {
+    background-color: #ffffff;
+    display: inline-block;
+    width: 55px; /* ancho del icono */
+    height: 55px; /* alto del icono */
+    border-radius: 50%; /* bordes redondeados */
+    padding: 5px;
+    margin-right: 0; /* Sin margen en modo colapsado */
+    transition: margin 0.3s ease;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+#menu .icono:hover {
+    transform: scale(1.2); /* agrandar imagen al pasar el ratón */
+}
+
+#menu .icono img {
+    width: 55px;
+    height: 55px;
+    display: block; /* para evitar espacio extra debajo de la imagen */
+    padding: auto; /* centrar imagen dentro del icono */
+}
+
+/* Texto (nombre de opción) */
+#menu .texto {
+  opacity: 0; /* invisible cuando colapsado */
+  margin-left: 0;
+  transition: opacity 0.7s ease;
+  overflow: hidden;
+}
+
+/* Cuando el menú está expandido: mostramos texto y margen a iconos */
+#menu.expandir .icono {
+  margin-right: 10px;
+}
+
+#menu.expandir .texto {
+  opacity: 1;
+  margin-left: 10px;
+}
+
+#info, #lenguajes, #contacto {
+  position: flex; 
+  gap: 20px;  
+  width: 92%;
+  height: 90%;
+  margin-left: 100px; /* espacio para el menú colapsado */
+  margin-top: 10px; /* espacio debajo de la cabecera */
+  padding: 20px;
+  background-color: #f0f4ff;
+  overflow-y: auto; /* scroll vertical si es necesario */
+  border-radius: 10px 10px 10px 10px; /* bordes redondeados */
+}
+
+#lenguajes {
+  width: 400px;
+  text-align: center; /* centrar texto */
+}
+
+/* Texto */
+#info p {
+  line-height: 1.6; /*espacio entre linea del parrafo*/
+  font-size: 17px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+#info h2, #lenguajes h3, #bd h3, #contacto h3 {
+  font-size: 30 px;
+  color: #122b6d;
+  margin: 10px;
+}
+
+#info img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%; /* circular */
+  border: 4px solid #122b6d;
+  transition: transform 0.5s ease, box-shadow 0.3s ease; 
+}
+
+#info figure {
+  justify-content: center;
+  display: flex;
+  flex-shrink: 0; /* evitar que la figura se reduzca */
+}
+
+#info img:hover {
+  transform: scale(1.1); /* agrandar imagen al pasar el ratón */
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5); /* sombra al pasar el ratón */
+}
+
+#lenguajes h4 {
+  text-align: left; /* Alinear a la izquierda en móviles */
+  margin-left: 10px;
+  color: #837a7a;
+}
+
+#contacto ul {
+  padding-left: 10px;
+}
+
+#lenguajes ul li, #contacto ul li {
+  margin: 10px 0; /* espacio entre elementos */
+  font-size: 16px; /* tamaño de fuente más pequeño en móviles */
+}
+
+#contacto .icono {
+  display: inline-block;
+  text-align: left; 
+  margin: 0;
+}
+
+#contacto ul li a {
+  margin-left: 0;
+  display: flex;
+  text-decoration: none; /* quitar subrayado */
+  color: black;
+}
+
+#contacto img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  padding: auto; /* centrar imagen dentro del icono */
+}
+
+#contacto .texto {
+  margin-left: 10px; /* espacio entre icono y texto */
+}
+
+/* Pie de foto */
+#info figcaption {
+  margin-top: 10px;
+  color: #122b6d;
+}
+
+#info #nombre {
+  font-weight: bold;
+}
+
+#lenguajes ul {
+  padding-left: 50px; /* espacio a la izquierda */
+  text-align: left; /* Alinear a la izquierda en móviles */
+  list-style-type: disc; /* usar puntos como viñetas */
+}
+
+#contacto ul {
+  list-style: none;
+}
+
+#on {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.switch {
+  position: relative; 
+  margin-left: 400px;
+  width: 60px;
+  height: 34px;
+  background-color: #e5e5e5;
+  border-radius: 34px;
+  cursor: pointer;
+  transition: background-color 0.4s ease;
+}
+
+.switch_circulo {
+  position: absolute;
+  top: 2px;
+  left: 2px;  
+  background: #ffffff;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.switch.on {
+  background-color: #59d25a;
+}
+
+.switch.on .switch_circulo {
+  transform: translateX(26px);
+}
+
+/* ---------------------------- estilos para telefonos -------------------------*/
+@media (max-width: 768px) {
+    header {
+      margin-top: 5px;
+      width: 100%; /* ancho completo */
+      height: 25px; /* altura de la cabecera en móviles */
+    }
+    
+    #menu {
+      width: 20%;          /* ancho cuando está colapsado */
+      height: auto;          /* altura del 80% de la ventana */
+    }
+
+    /*estilo para section*/
+    #info, #lenguajes, #bd, #contacto {
+      text-align: center;
+      max-width: 70%;
+      height: auto;
+      margin-left: 25%;
+    }
+
+    #info figure {
+      display: inline-block; /* para que la figura ocupe solo el espacio necesario */
+      flex-shrink: 0; /* evitar que la figura se reduzca */
+      margin: 0 auto; /* centrar figura */
+      text-align: center;
+    }
+
+    #info #nombre {
+      font-size: 30px; /* tamaño de fuente más pequeño en móviles */
+    }
+
+    #info #profesion {
+      font-size: 16px; /* tamaño de fuente más pequeño en móviles */
+    }
+}

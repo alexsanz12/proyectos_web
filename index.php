@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Inicio - Portafolio</title>
   <link rel="stylesheet" href="css/estilos.css">
+  <script src="funciones/menu.js" defer></script>
 </head>
 <body>
 
@@ -87,17 +88,13 @@
       </ul>
     </section>
   </main>
-  
-  <button id="on">
-    <img src="img/icono_on.svg" alt="Fondo" id="fondo">
-  </button>
 
-  <div id="icono_switch" class="switch">
+  <!-- <div id="icono_switch" class="switch">
     <div class="switch_circulo"></div>
-  </div>
+  </div> -->
 
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
+  <!-- <script src="funciones/menu.js">
+    /* document.addEventListener('DOMContentLoaded', () => {
       const menu = document.getElementById('menu');
       const btn = document.getElementById('menu-btn');
       const btn_on = document.getElementById('on');
@@ -111,25 +108,14 @@
         if (!menu.contains(e.target) && !btn.contains(e.target)) {
           menu.classList.remove('expandir');
         }
-      });
+      }); */
 
-      // Cambiar el icono del botón al hacer clic
-      btn_on.addEventListener('click', () => {
-        const icono = btn_on.querySelector('#on img');
-        if (icono.src.includes('icono_on.svg')) {
-          icono.src = 'img/icono_off.svg'; // Cambia al icono de cerrar
-        } else {
-          icono.src = 'img/icono_on.svg'; // Vuelve al icono de menú
-        }
-      });
-
-      const toggle = document.getElementById('icono_switch');
+      /* const toggle = document.getElementById('icono_switch');
 
       toggle.addEventListener('click', () => {
         toggle.classList.toggle('on');
-      });
-    });
-  </script>
-
+      }); */
+    /* }); */
+  </script> -->
 </body>
 </html>

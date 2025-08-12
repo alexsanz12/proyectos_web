@@ -1,0 +1,183 @@
+#generador {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 40%;
+    margin-top: 10px;
+    margin-left: 30%;
+    background-color: #122b6d;
+    padding: 20px;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(36, 59, 142, 0.3);
+    align-items: center;
+}
+
+#contenedor_titulo h2 {
+    font-size: 28px;
+    color: white;
+    text-align: center;
+    margin: 10px;
+}
+
+#contenedor_titulo #descripcion p {
+    max-width: 70%;
+    text-align: center;
+    color: #dfdede;
+    margin: 0 auto;
+}
+
+#contenedor_contra {
+    display: flex;
+    align-items: center;  /* centra verticalmente */
+    justify-content: center;
+    width: 100%;
+}
+
+#contenedor_contra p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    height: auto;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: #e0e9ff;
+    color: #8c8c8c;
+    word-break: break-all;
+}
+/*controla la imagen de copiar la contra*/
+#contenedor_contra img {
+    width: 45px;
+    height: 45px;
+    transition: transform 0.5s ease; /* transición suave */
+}
+#contenedor_contra img:hover {
+    cursor: pointer;
+    transform: scale(1.2); /* agranda la imagen al pasar el ratón */
+}
+#contenedor_longitud {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+#contenedor_longitud p {
+    font-size: 16px;
+    text-align: left;
+    color: #dfdede;
+    margin: 0;
+    margin-left: 20px;
+}
+
+#contenedor_barra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 100%;
+    gap: 10px;
+}
+
+#barra {
+    width: 90%;
+}
+
+#contenedor_barra p {
+    height: auto;
+    margin: 0;
+}
+
+#contenedor_caracteres {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #dfdede; /* color del texto de los botones */
+    width: 100%;
+    border-radius: 20px;
+    background-color: #253d7b; 
+}
+
+#contenedor_btn {
+    display: flex;
+    align-items: center;
+    width: 90%;
+}
+
+#letras, #num_sim {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    gap: 20px;
+    padding: 10px;
+}
+
+.boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.texto {
+    font-size: 16px;
+    color: #dfdede;
+    margin: 0;
+}
+
+#on {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.switch {
+  position: relative; 
+  width: 60px;
+  height: 34px;
+  background-color: #e5e5e5;
+  border-radius: 34px;
+  cursor: pointer;
+  transition: background-color 0.4s ease;
+}
+
+.switch_circulo {
+  position: absolute;
+  top: 2px;
+  left: 2px;  
+  background: #ffffff;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.switch.on {
+  background-color: #59d25a;
+}
+
+.switch.on .switch_circulo {
+  transform: translateX(26px);
+}
+
+#btn_generar {
+    width: 30%;
+    height: 40px;
+    color: white;
+    font-weight:900;
+    border: none;
+    border-radius: 20px;
+    margin: 20px;
+    background-color: #3ec23f;
+}
+
+/* ---------------------------- estilos para telefonos -------------------------*/
+@media (max-width: 768px) {
+    #generador {
+        width: calc(100% - 30%); 
+        margin-left: 25%;
+    }
+}

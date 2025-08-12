@@ -26,7 +26,7 @@ header {
   position: fixed;      /* posición fija */
   top: 70px;            /* debajo de la cabecera */
   left: 0;              /* alineado a la izquierda */
-  height: 90%;          /* altura del 90% de la ventana */
+  height: auto;          /* altura del 90% de la ventana */
   background-color: #122b6d;
   color: white;
   width: 90px;          /* ancho cuando está colapsado */
@@ -113,7 +113,8 @@ header {
 #info, #lenguajes, #contacto {
   position: flex; 
   gap: 20px;  
-  width: 92%;
+  /* width: 92%; */
+  width: calc(100% - 150px); /* ancho máximo */ 
   height: 90%;
   margin-left: 100px; /* espacio para el menú colapsado */
   margin-top: 10px; /* espacio debajo de la cabecera */
@@ -220,7 +221,7 @@ header {
   list-style: none;
 }
 
-#on {
+/* #on {
   background: none;
   border: none;
   padding: 0;
@@ -255,7 +256,7 @@ header {
 
 .switch.on .switch_circulo {
   transform: translateX(26px);
-}
+} */
 
 /* ---------------------------- estilos para telefonos -------------------------*/
 @media (max-width: 768px) {
@@ -267,13 +268,14 @@ header {
     
     #menu {
       width: 20%;          /* ancho cuando está colapsado */
-      height: auto;          /* altura del 80% de la ventana */
+      height: auto;          /* altura automática */
     }
 
     /*estilo para section*/
     #info, #lenguajes, #bd, #contacto {
       text-align: center;
-      max-width: 70%;
+      width: calc(100% - 30%);
+      /* max-width: 70%; */
       height: auto;
       margin-left: 25%;
     }

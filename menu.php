@@ -13,7 +13,7 @@
       </a>
     </li>
     <li>
-      <a href="proyectos.php">
+      <a href="generadorContra.php">
         <span class="icono"> <img src="img/icono_contra.svg" alt="🔑"> </span>
         <span class="texto">Generador de Contraseña</span>
       </a>
